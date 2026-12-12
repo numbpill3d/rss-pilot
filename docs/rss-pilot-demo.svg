@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1120" viewBox="0 0 900 1120">
+  <rect width="900" height="1120" fill="#090a0a"/>
+  <rect x="28" y="28" width="844" height="90" fill="#171919" stroke="#858b83" stroke-width="2"/>
+  <text x="52" y="83" fill="#fff" font-family="monospace" font-size="34" font-weight="bold">RSS PILOT</text>
+  <text x="265" y="80" fill="#aeb3ad" font-family="monospace" font-size="18">// PERSONAL FEED TERMINAL</text>
+  <rect x="720" y="49" width="118" height="48" fill="#202323" stroke="#858b83"/>
+  <text x="744" y="80" fill="#fff" font-family="monospace" font-size="18">FEEDS</text>
+  <rect x="28" y="140" width="844" height="146" fill="#171919" stroke="#858b83" stroke-width="2"/>
+  <text x="52" y="174" fill="#aeb3ad" font-family="monospace" font-size="17">TARGET FEED</text>
+  <rect x="50" y="190" width="800" height="48" fill="#202323" stroke="#858b83"/>
+  <text x="70" y="222" fill="#fff" font-family="monospace" font-size="20">numbpilled</text>
+  <text x="52" y="268" fill="#aeb3ad" font-family="monospace" font-size="15">https://numbpilled.neocities.org/  //  2 ENTRIES</text>
+  <rect x="28" y="308" width="844" height="400" fill="#171919" stroke="#858b83" stroke-width="2"/>
+  <text x="52" y="344" fill="#aeb3ad" font-family="monospace" font-size="17">NEW ENTRY</text>
+  <text x="52" y="380" fill="#aeb3ad" font-family="monospace" font-size="15">TITLE</text>
+  <rect x="50" y="392" width="800" height="44" fill="#202323" stroke="#858b83"/>
+  <text x="68" y="421" fill="#fff" font-family="monospace" font-size="18">a note from the pocket terminal</text>
+  <text x="52" y="466" fill="#aeb3ad" font-family="monospace" font-size="15">LINK</text>
+  <rect x="50" y="478" width="800" height="44" fill="#202323" stroke="#858b83"/>
+  <text x="68" y="507" fill="#fff" font-family="monospace" font-size="18">https://numbpilled.neocities.org/log</text>
+  <text x="52" y="552" fill="#aeb3ad" font-family="monospace" font-size="15">DESCRIPTION</text>
+  <rect x="50" y="564" width="800" height="96" fill="#202323" stroke="#858b83"/>
+  <text x="68" y="601" fill="#fff" font-family="monospace" font-size="18">draft saved locally, ready for preview</text>
+  <rect x="50" y="680" width="174" height="44" fill="#d9ded2" stroke="#858b83"/>
+  <text x="68" y="709" fill="#080909" font-family="monospace" font-size="16">+ ADD DRAFT</text>
+  <rect x="28" y="730" width="844" height="300" fill="#171919" stroke="#858b83" stroke-width="2"/>
+  <text x="52" y="766" fill="#aeb3ad" font-family="monospace" font-size="17">RECENT ENTRIES</text>
+  <rect x="50" y="786" width="800" height="190" fill="#202323" stroke="#858b83"/>
+  <text x="72" y="830" fill="#fff" font-family="monospace" font-size="19">&gt; a note from the pocket terminal</text>
+  <text x="72" y="872" fill="#fff" font-family="monospace" font-size="19">&gt; status report / december</text>
+  <text x="52" y="1010" fill="#aeb3ad" font-family="monospace" font-size="15">[ READY .. ]</text>
+  <text x="650" y="1010" fill="#aeb3ad" font-family="monospace" font-size="15">F1 HELP   ESC CLEAR</text>
+</svg>

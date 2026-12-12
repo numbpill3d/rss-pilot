@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#090a0a"/>
+  <text x="64" y="100" fill="#f1f1e6" font-family="monospace" font-size="30">RSS PILOT // SYSTEM 1.9</text>
+  <text x="64" y="140" fill="#f1f1e6" font-family="monospace" font-size="25">-----------------------</text>
+  <text x="64" y="220" fill="#f1f1e6" font-family="monospace" font-size="24">[ MEMORY CHECK ........ OK ]</text>
+  <text x="64" y="260" fill="#f1f1e6" font-family="monospace" font-size="24">[ FEED INDEX .......... OK ]</text>
+  <text x="64" y="300" fill="#f1f1e6" font-family="monospace" font-size="24">[ SERIAL LINK .......... OK ]</text>
+  <text x="64" y="380" fill="#aeb3ad" font-family="monospace" font-size="24">mounting pocket terminal</text>
+  <text x="64" y="450" fill="#fff" font-family="monospace" font-size="26">READY_</text>
+</svg>
